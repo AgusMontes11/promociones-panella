@@ -1,0 +1,81 @@
+/* Fondo con imagen + blur */
+.login-bg {
+  position: relative;
+  min-height: 100vh;
+  background-image: url("/fondo-login.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: flex-start;   /* ✅ ya no queda centrado vertical */
+  justify-content: center;   /* ✅ sigue centrado horizontal */
+
+  padding-top: 120px;        /* ✅ lo baja desde arriba */
+  overflow: hidden;
+
+    /* ✅ ANIMACIÓN DE ENTRADA DEL FONDO */
+  animation: bgFadeZoom 1.2s ease-out forwards;
+  transform: scale(1.05);
+  opacity: 0;
+}
+
+/* ✅ Animación elegante */
+@keyframes bgFadeZoom {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Capa de blur encima del fondo */
+.login-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: inherit;
+  background-size: cover;
+  background-position: center;
+  filter: blur(10px);
+  transform: scale(1.1); /* evita bordes feos */
+  z-index: 1;
+}
+
+/* Oscurecido sutil para mejor contraste */
+.login-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 2;
+}
+
+/* Caja del formulario */
+.login-card {
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  max-width: 400px;
+
+  /* ✅ EFECTO GLASS / GLOSS */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.669),
+    rgba(255, 255, 255, 0.454)   
+  );
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 15px;
+
+  padding: 34px 30px;
+
+  /* ✅ SOMBRA MÁS ELEGANTE */
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+
+  /* ✅ LO SUBIMOS UN POCO */
+  transform: translateY(-100px);
+}

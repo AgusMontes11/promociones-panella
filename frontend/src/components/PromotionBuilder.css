@@ -1,0 +1,146 @@
+/* TÍTULO PRINCIPAL */
+.builder-title {
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+}
+
+/* TEXTO CUANDO NO HAY PRODUCTOS */
+.builder-empty {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* NOMBRE DEL PRODUCTO */
+.builder-product-name {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* TARJETA PRINCIPAL */
+.shopify-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-main);
+  color: var(--text-main);
+  transition: all 0.2s ease;
+}
+
+.shopify-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* TABLA DE ESCALONADAS */
+.builder-table {
+  background: transparent;
+  color: var(--text-main);
+}
+
+.builder-th {
+  background: rgba(255,255,255,0.05);
+  color: var(--text-main);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* INPUTS */
+.builder-input {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-main) !important;
+}
+
+.builder-input:focus {
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.3);
+}
+
+/* BOTÓN ELIMINAR */
+.builder-remove-btn {
+  background: #f87171;
+  border: none;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.builder-remove-btn:hover {
+  background: #ef4444;
+}
+
+/* BOTÓN AGREGAR ESCALONADA */
+.builder-add-btn {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.builder-add-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* STICKY HEADER */
+.sticky-header th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+/* FLOATING BTN */
+.floating-add-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: white;
+  border: none;
+  box-shadow: var(--shadow-main);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.floating-add-btn:hover {
+  transform: scale(1.08);
+}
+
+/* =============================
+   ELIMINAR BLANCOS MOLESTOS (BOOTSTRAP)
+   ============================= */
+
+/* Fondo blanco del thead */
+.builder-table thead th {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: var(--text-main) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+/* Fondo interno del table (el blanco que ves) */
+.builder-table {
+  background: transparent !important;
+  border-collapse: separate; /* evita lineas blancas internas */
+  border-color: var(--border-color) !important;
+}
+
+/* Eliminar borde blanco derecho / inferior */
+.builder-table tr,
+.builder-table td {
+  background: transparent !important;
+  border-color: var(--border-color) !important;
+}
+

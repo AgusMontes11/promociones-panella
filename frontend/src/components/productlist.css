@@ -1,0 +1,315 @@
+/* ============================================================
+   TRUE DARK MODE PATCH (se respeta tu theme actual)
+============================================================ */
+
+.shopify-table {
+  background: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+
+.shopify-table thead tr {
+  background: var(--bg-card) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.shopify-table thead th {
+  background: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+
+.shopify-table tbody tr {
+  background: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+
+.shopify-table tbody tr:hover {
+  background: rgba(255,255,255,0.04) !important;
+}
+
+.shopify-table td,
+.shopify-table th {
+  background: transparent !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+
+.shopify-checkbox {
+  accent-color: var(--accent);
+}
+
+/* ============================================================
+   GENERAL PAGE STYLES
+============================================================ */
+
+.shopify-page {
+  font-size: 14px;
+  color: var(--text-main);
+}
+
+.shopify-title {
+  font-size: 28px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #204c96, #62c5d5);
+  -webkit-background-clip: text;
+  color: transparent;
+  letter-spacing: -0.5px;
+  margin-bottom: 20px;
+}
+
+/* ============================================================
+   CARDS
+============================================================ */
+
+.shopify-card {
+  background: var(--bg-card);
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-main);
+  transition: 0.25s;
+}
+
+/* ============================================================
+   INPUTS + SELECTS
+============================================================ */
+
+.shopify-input,
+.shopify-select {
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  padding: 8px 10px;
+  background: var(--bg-card);
+  color: var(--text-main);
+  transition: 0.15s;
+}
+
+.shopify-input:focus,
+.shopify-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+}
+
+/* ============================================================
+   CATEGORY TAGS
+============================================================ */
+
+.shopify-tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+  color: var(--text-main);
+}
+
+.shopify-tag.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+/* ============================================================
+   TABLE
+============================================================ */
+
+.shopify-table-container {
+  width: 100%;
+}
+
+.shopify-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.shopify-table {
+  font-size: 14px;
+  min-width: 640px; /* no se aplasta en mobile */
+}
+
+.shopify-thead {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.shopify-thumb {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+
+.shopify-outline-btn {
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-main);
+  border-radius: 9px;
+  padding: 5px 10px;
+}
+
+.shopify-outline-btn:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.shopify-danger-btn {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #7f1d1d;
+  border-radius: 9px;
+  padding: 5px 10px;
+}
+
+.shopify-danger-btn:hover {
+  background: #fecaca;
+}
+
+.shopify-paginacion-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.shopify-paginacion-btn:hover {
+  opacity: 0.85;
+}
+
+.shopify-paginacion-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.shopify-page-indicator {
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+/* ============================================================
+   SKELETON LOADING (adaptado al dark mode)
+============================================================ */
+
+.shopify-skeleton-row {
+  height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    var(--bg-card),
+    rgba(255,255,255,0.06),
+    var(--bg-card)
+  );
+  background-size: 200% 100%;
+  animation: shopify-skeleton 1.4s ease-in-out infinite;
+  border: 1px solid var(--border-color);
+}
+
+@keyframes shopify-skeleton {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* ============================================================
+   MODALES
+============================================================ */
+
+.shopify-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.shopify-modal {
+  background: var(--bg-card);
+  border-radius: 14px;
+  padding: 18px 22px;
+  width: min(420px, 90%);
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-main);
+  color: var(--text-main);
+}
+
+.shopify-modal.small {
+  width: 360px;
+}
+
+.shopify-close-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: var(--text-main);
+}
+
+.shopify-close-btn:hover {
+  background: var(--border-color);
+}
+
+/* ============================================================
+   RESPONSIVE OPTIMIZADO
+============================================================ */
+
+@media (max-width: 992px) {
+  .shopify-page {
+    padding: 12px;
+  }
+
+  .shopify-title {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .shopify-card {
+    border-radius: 12px;
+  }
+
+  .shopify-table {
+    font-size: 13px;
+  }
+
+  .shopify-thumb {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .shopify-title {
+    font-size: 20px;
+  }
+
+  .shopify-input,
+  .shopify-select {
+    width: 100%;
+  }
+
+  .shopify-table {
+    min-width: 560px;
+  }
+
+  .shopify-modal {
+    padding: 16px;
+    width: 95%;
+  }
+
+  .shopify-modal.small {
+    width: 92%;
+  }
+}

@@ -1,0 +1,6 @@
+/* === Tailwind + Animaciones === */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* === Nada más. Nada de resets. Nada de variables. 
+   Tu sistema de diseño está en styles.css === */
